@@ -266,7 +266,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
       },
       {
         id: 'sandwich-layaly',
-        name: 'Sandwich Layaly',
+        name: 'Sandwich Royal',
         description: '2 steaks smash, 1 tenders, cheddar, crudités',
         price: '9€',
         image: sandwichLayaly,
@@ -312,7 +312,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
       },
       {
         id: 'pitta-layaly',
-        name: 'Pitta Layaly',
+        name: 'Pitta Royal',
         description: '2 steaks smash, 1 tenders, cheddar, crudités',
         price: '9€',
         image: pittaHero,
